@@ -1,0 +1,21 @@
+Name: vydehi
+
+Career Objective:
+Motivated Computer Science student seeking opportunities in software development and data analysis.
+
+Education:
+B.Tech in Computer Science Engineering
+
+Technical Skills:
+Python
+SQL
+Pandas
+Machine Learning
+HTML
+CSS
+
+Projects:
+Developed data analysis and machine learning based projects using Python.
+
+Experience:
+Hands-on experience in Python programming and data processing.
